@@ -1,0 +1,91 @@
+1
+00:00:03,205 --> 00:00:08,225
+Winter on-call rotas usually go to whoever speaks last in team chat.
+
+2
+00:00:09,210 --> 00:00:14,780
+Lamplighter Rota turns twenty-one holiday days into a snowy lane of street lamps.
+
+3
+00:00:15,581 --> 00:00:17,861
+Each post height is the day weight, so
+
+4
+00:00:17,861 --> 00:00:20,681
+Christmas Day towers above an ordinary Tuesday.
+
+5
+00:00:21,493 --> 00:00:24,811
+Switching to the carry-forward lens shows who carried
+
+6
+00:00:24,811 --> 00:00:27,753
+extra last winter and starts lighter this year.
+
+7
+00:00:28,555 --> 00:00:32,087
+The Today panel flags unfilled lanterns, rule
+
+8
+00:00:32,087 --> 00:00:35,305
+warnings, and the spread across the team.
+
+9
+00:00:36,104 --> 00:00:38,552
+Clicking any item focuses that lamp post
+
+10
+00:00:38,552 --> 00:00:41,184
+and opens every shift and effective holder.
+
+11
+00:00:41,994 --> 00:00:45,485
+View-as switches between the rota manager perspective and
+
+12
+00:00:45,485 --> 00:00:47,874
+an engineer looking at their own lamps.
+
+13
+00:00:48,677 --> 00:00:50,951
+Every lamp on the lane matches the
+
+14
+00:00:50,951 --> 00:00:54,697
+accessible rota grid, including replayed accepted swaps.
+
+15
+00:00:55,500 --> 00:00:58,354
+At the Swap post, engineers offer shifts with
+
+16
+00:00:58,354 --> 00:01:00,890
+a live eleven-hour rest and leave check.
+
+17
+00:01:01,703 --> 00:01:04,905
+A swap that breaks the EU eleven-hour daily rest
+
+18
+00:01:04,905 --> 00:01:07,773
+minimum is blocked before it can be posted.
+
+19
+00:01:08,580 --> 00:01:11,628
+On the Rota desk, the manager adjusts holiday
+
+20
+00:01:11,628 --> 00:01:15,150
+weights and runs the deterministic pair-swap solver.
+
+21
+00:01:15,956 --> 00:01:20,996
+Filling the remaining gap brings coverage to one hundred percent and unlocks publishing.
+
+22
+00:01:21,811 --> 00:01:27,871
+The Burden ledger tracks running points and computes next winter carry-forward automatically.
+
+23
+00:01:28,677 --> 00:01:33,747
+Fair holiday on-call, remembered across years and built on Microsoft Fabric Apps.
